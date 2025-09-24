@@ -1,0 +1,204 @@
+.hero {
+  padding: 60px 0;
+}
+
+.hero__wrapper {
+  box-sizing: border-box;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.hero__line {
+  font-family: 'Mulish', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  padding-left: 3px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 13px;
+}
+
+.hero__line-desc,
+.hero__line-year {
+  writing-mode: sideways-lr;
+}
+
+.hero__line-white {
+  width: 1px;
+  height: clamp(432px, 38vw, 536px);
+  background-color: var(--co-white);
+}
+
+.hero__content {
+  max-width: 740px;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 160px;
+}
+
+.hero__content-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 40px;
+}
+
+.content__achievements {
+  display: flex;
+  justify-content: flex-start;
+  gap: 60px;
+}
+
+.content__achievements-sessions-num {
+  font-size: 48px;
+  font-weight: 300;
+  line-height: 148%;
+}
+.content__achievements-sessions-desc {
+  font-family: 'Mulish', sans-serif;
+  font-size: 14px;
+  line-height: 162%;
+  text-indent: 27px;
+  letter-spacing: 1.1px;
+}
+
+.content__title {
+  max-width: 740px;
+  font-size: clamp(4.25rem, 0.821rem + 7.14vw, 7.25rem);
+  font-weight: 300;
+  line-height: 113.8%;
+  text-transform: uppercase;
+}
+
+.content__desc {
+  text-transform: uppercase;
+  font-size: 20px;
+}
+
+.hero__content-scroll {
+  cursor: pointer;
+  transition: .2s all;
+}
+
+.scroll-desc {
+  display: inline-block;
+  font-family: 'Mulish', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  margin-right: 5px;
+}
+
+.scroll-arrow {
+  width: 24px;
+  height: 21px;
+  stroke: var(--co-white);
+}
+
+.hero__picture {
+  display: flex;
+  align-items: center;
+}
+
+.hero__picture-img {
+  max-width: clamp(150px, 15vw, 220px);
+  max-height: auto;
+}
+
+.hero__person {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 60px;
+}
+
+.hero__person-img {
+  max-width: clamp(220px, 20vw, 280px);
+  max-height: auto;
+}
+
+.hero__person-desc {
+  max-width: 220px;
+  text-align: right;
+  font-family: 'Mulish', sans-serif;
+  font-size: 16px;
+  line-height: 150%;
+}
+
+@media (max-width: 1020px) {
+  .hero__picture {
+    display: none;
+  }
+}
+
+@media (min-width: 769px) {
+  .hero__content-scroll:hover {
+    color: var(--co-red);
+  }
+  .hero__content-scroll:hover .scroll-arrow {
+    stroke: var(--co-red);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero__content {
+    padding-left: 42px;
+  }
+  .content__achievements {
+    padding-bottom: 5px;
+  }
+  .content__title {
+    max-width: 410px;
+  }
+  .hero__content-scroll:active {
+    color: var(--co-red);
+  }
+  .hero__content-scroll:active .scroll-arrow {
+    stroke: var(--co-red);
+  }
+
+}
+
+@media (max-width: 760px) {
+  .hero__line {
+    display: none;
+  }
+  .hero__content {
+    padding-left: 0px;
+  }
+  .content__title {
+    max-width: 345px;
+    font-size: 56px;
+  }
+}
+
+@media (max-width: 630px) {
+  .hero__wrapper {
+    width: 100%;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+  }
+  .hero__content-scroll {
+    display: none;
+  }
+    .content__achievements {
+    padding-bottom: 0px;
+  }
+  .content__achievements-sessions-num {
+    line-height: 118%;
+    margin-bottom: 6px;
+  }
+  .content__achievements-sessions-desc {
+   letter-spacing: .9px;
+  }
+  .hero__person {
+    width: 100%;
+  }
+}
+
