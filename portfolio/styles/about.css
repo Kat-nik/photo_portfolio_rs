@@ -1,0 +1,72 @@
+.about {
+  padding: 60px 0;
+}
+
+.about__wrapper {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+.about__me,
+.about__goal,
+.about__motto {
+  max-width: calc(33.3% - 26.6px);
+}
+.about__me-img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 34px;
+}
+.about__me-title {
+  color: var(--co-black);
+  margin-bottom: 14px;
+}
+
+.about__me-desc,
+.about__goal-desc,
+.about__motto-desc {
+  color: var(--co-black);
+  font-family: 'Mulish', sans-serif;
+  font-size: 16px;
+  line-height: 150%;
+}
+
+.about__goal-img {
+  width: 100%;
+  height: auto;
+}
+.about__goal-desc {
+  margin-bottom: 38px;
+}
+
+.about__motto-img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 38px;
+}
+
+
+@media (max-width: 768px) {
+  .about__wrapper {
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 40px;
+  }
+  .about__me,
+  .about__goal,
+  .about__motto {
+    max-width: 100%;
+  }
+  .about__motto-img {
+    display: none;
+  }
+  .about__motto-desc {
+    margin-top: -5px;
+  }
+}
+
+@media (max-width: 380px) {
+  .about__motto-desc {
+    margin-top: -2px;
+  }
+}
