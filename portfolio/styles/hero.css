@@ -3,7 +3,6 @@
 }
 
 .hero__wrapper {
-  box-sizing: border-box;
   width: 100%;
   display: flex;
   justify-content: space-between;
@@ -34,7 +33,7 @@
 
 .hero__content {
   max-width: 740px;
-  padding-left: 20px;
+  padding-left: 13px;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
@@ -83,13 +82,8 @@
 .hero__content-scroll {
   cursor: pointer;
   transition: .2s all;
-}
-
-.scroll-desc {
-  display: inline-block;
   font-family: 'Mulish', sans-serif;
   font-size: 16px;
-  font-weight: 400;
   margin-right: 5px;
 }
 
