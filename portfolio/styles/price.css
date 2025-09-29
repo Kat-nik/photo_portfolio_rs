@@ -61,8 +61,8 @@
 
 .form__title {
   font-family: 'Mulish', sans-serif;
+  font-style: italic;
   font-size: 16px;
-  font-weight: 400;
 }
 
 .card__btn {
