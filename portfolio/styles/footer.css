@@ -47,11 +47,6 @@
   color: var(--co-black);
 }
 
-.form__name:hover,
-.form__phone:hover {
-  border: 1px solid var(--co-red);
-}
-
 .form__submit-btn {
   box-sizing: border-box;
   width: 200px;
@@ -72,11 +67,6 @@
   flex-shrink: 0;
 }
 
-.form__submit-btn:hover {
-  background-color: var(--co-red);
-  color: var(--co-black);
-}
-
 .footer__contacts {
   background-color: var(--co-black);
 }
@@ -88,13 +78,33 @@
   gap: 40px;
 }
 
-.footer-list__item {
-}
 .footer-list__item-link {
   font-size: 16px;
   line-height: 150%;
   text-transform: uppercase;
   cursor: pointer;
+  transition: .2s all;
+}
+
+.form__name:focus,
+.form__phone:focus {
+  outline: none;
+}
+
+@media (hover:hover) {
+  .form__name:hover,
+  .form__phone:hover {
+    border: 1px solid var(--co-red);
+  }
+
+  .form__submit-btn:hover {
+    background-color: var(--co-red);
+    color: var(--co-black);
+  }
+
+  .footer-list__item-link:hover {
+    color: var(--co-red);
+  }
 }
 
 @media (max-width: 680px) {

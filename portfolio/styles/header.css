@@ -23,13 +23,15 @@
   transition: .2s all;
 }
 
-.list__item-link:hover {
-  cursor: pointer;
-  color: var(--co-red);
-}
-
 .hamburger {
   display: none;
+}
+
+@media (hover:hover) {
+  .list__item-link:hover {
+    cursor: pointer;
+    color: var(--co-red);
+  }
 }
 
 @media (max-width: 768px) {

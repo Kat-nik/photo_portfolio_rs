@@ -103,14 +103,17 @@ details > summary::marker {
   line-height: 150%;
 }
 
-.accordion__summary:hover {
+@media (hover:hover) {
+  .accordion__summary:hover {
   color: var(--co-red);
+  }
+
+  .accordion__summary:hover::before,
+  .accordion__summary:hover::after {
+    background-color: var(--co-red);
+  }
 }
 
-.accordion__summary:hover::before,
-.accordion__summary:hover::after {
-  background-color: var(--co-red);
-}
 
 @media (max-width: 768px) {
   .faq__wrapper {
