@@ -91,6 +91,14 @@
   outline: none;
 }
 
+.modal-form {
+  flex-direction: column;
+}
+
+.modal-form .form__submit-btn {
+  width: 100%;
+}
+
 @media (hover:hover) {
   .form__name:hover,
   .form__phone:hover {
